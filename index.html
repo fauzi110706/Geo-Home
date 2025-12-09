@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geo-Home | Platform Properti Geografis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="home">
+    <nav>
+      <div class="logo"><a href="penutup.html">
+        <!-- Ganti logo di bawah dengan file gambar kamu sendiri -->
+        <img src="logo rv.png"alt="Geo-Home Logo"></a>
+        <h1>Geo-Home</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+         <li><a href="#analisis">Analisis</a></li>
+        <li><a href="#features">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-content">
+      <h2>Temukan Rumah Ideal dengan Data Geografis Akurat</h2>
+      <p>Platform cerdas untuk mendukung keputusan pembelian rumah berdasarkan lokasi dan kondisi lingkungan.</p>
+      <a href="#map" class="btn">Jelajahi Sekarang</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>Tentang Geo-Home</h2>
+    <div class="about-content">
+      <img src="foto penutup.jpg" alt="Tentang Geo-Home">
+      <div class="text">
+        <p>Geo-Home membantu calon pembeli rumah memahami kondisi geografis sebelum membeli. Dengan data banjir, jarak fasilitas umum, hingga kualitas lingkungan, kamu bisa memilih lokasi yang aman dan strategis.</p>
+        <ul>
+          <li>📍 Cek tingkat risiko banjir & keamanan.</li>
+          <li>🏫 Lihat jarak ke sekolah, transportasi, dan tempat kerja.</li>
+          <li>🏠 Dapatkan rekomendasi rumah sesuai gaya hidupmu.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+<!-- ================= ANALISIS SECTION ================= -->
+  <section id="analisis" class="analysis-section">
+    <div class="container">
+      <h2 class="section-title">Analisis Skor Lokasi</h2>
+      <p class="section-subtitle">Klik "Lihat Detail" untuk membuka spesifikasi lengkap & penjelasan tiap rumah.</p>
+
+      <div class="card-container" id="cardContainer">
+        <!-- 10 cards: hanya beberapa contoh card tampak; semua 10 disertakan di HTML -->
+        <!-- Card 1 -->
+        <article class="house-card">
+          <img src="foto perumahan1.jpg" alt="Rumah 1">
+          <div class="card-content">
+            <h3>Green Valley</h3>
+            <p class="loc">📍 Jakarta Selatan</p>
+            <div class="mini-scores">
+              <span class="score">🔒 8</span>
+              <span class="score">🏫 8</span>
+              <span class="score">💧 8</span>
+            </div>
+            <div class="card-actions">
+              <button class="learn-btn" data-id="1">Lihat Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="house-card">
+          <img src="foto perumahan2.jpg" alt="Rumah 2">
+          <div class="card-content">
+            <h3>Emerald Park</h3>
+            <p class="loc">📍 Tangerang</p>
+            <div class="mini-scores">
+              <span class="score">🔒 9</span>
+              <span class="score">🏫 8</span>
+              <span class="score">💧 9</span>
+            </div>
+            <div class="card-actions">
+              <button class="learn-btn" data-id="2">Lihat Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="house-card">
+          <img src="foto perumaha3jpg.jpg" alt="Rumah 3">
+          <div class="card-content">
+            <h3>Sentosa Residence</h3>
+            <p class="loc">📍 Surabaya</p>
+            <div class="mini-scores">
+              <span class="score">🔒 7</span>
+              <span class="score">🏫 8</span>
+              <span class="score">💧 6</span>
+            </div>
+            <div class="card-actions">
+              <button class="learn-btn" data-id="3">Lihat Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 (hidden initially) -->
+        <article class="house-card hidden">
+          <img src="foto perumaha4jpg.jpg" alt="Rumah 4">
+          <div class="card-content">
+            <h3>Sakura Residence</h3>
+            <p class="loc">📍 Bekasi</p>
+            <div class="mini-scores">
+              <span class="score">🔒 8</span>
+              <span class="score">🏫 7</span>
+              <span class="score">💧 5</span>
+            </div>
+            <div class="card-actions">
+              <button class="learn-btn" data-id="4">Lihat Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 (hidden) -->
+        <article class="house-card hidden">
+          <img src="foto perumahan5.jpg" alt="Rumah 5">
+          <div class="card-content">
+            <h3>Mawar Estate</h3>
+            <p class="loc">📍 Bandung</p>
+            <div class="mini-scores">
+              <span class="score">🔒 9</span>
+              <span class="score">🏫 9</span>
+              <span class="score">💧 8</span>
+            </div>
+            <div class="card-actions">
+              <button class="learn-btn" data-id="5">Lihat Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 (hidden) -->
+        <article class="house-card hidden">
+          <img src="foto perumahan6.jpg" alt="Rumah 6">
+          <div class="card-content">
+            <h3>Mentari Residence</h3>
+            <p class="loc">📍 Depok</p>
+            <div class="mini-scores">
+              <span class="score">🔒 7</span>
+              <span class="score">🏫 7</span>
+              <span class="score">💧 6</span>
+            </div>
+            <div class="card-actions">
+              <button class="learn-btn" data-id="6">Lihat Detail</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="center-btn">
+        <button id="loadMoreBtn" class="load-more">Lihat Lebih Banyak</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MODAL DETAIL (DARK PREMIUM) ================= -->
+  <div id="modal" class="modal">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+
+      <div class="modal-body">
+        <div class="modal-left">
+          <img id="modal-img" src="" alt="house image">
+          <div class="modal-nav">
+            <button id="prevBtn" class="nav-btn"><i class="fa-solid fa-chevron-left"></i></button>
+            <button id="nextBtn" class="nav-btn"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+        <div class="modal-right">
+          <h3 id="modal-title"></h3>
+          <p class="meta" id="modal-location"></p>
+
+          <table class="spec-table">
+            <tr><td><i class="fa-solid fa-ruler-combined"></i> Luas Bangunan</td><td id="spec-lb"></td></tr>
+            <tr><td><i class="fa-solid fa-tree-city"></i> Luas Tanah</td><td id="spec-lt"></td></tr>
+            <tr><td><i class="fa-solid fa-bed"></i> Kamar Tidur</td><td id="spec-kt"></td></tr>
+            <tr><td><i class="fa-solid fa-toilet"></i> Kamar Mandi</td><td id="spec-km"></td></tr>
+            <tr><td><i class="fa-solid fa-car"></i> Carport</td><td id="spec-carport"></td></tr>
+            <tr><td><i class="fa-solid fa-bolt"></i> Listrik</td><td id="spec-listrik"></td></tr>
+            <tr><td><i class="fa-solid fa-droplet"></i> Air</td><td id="spec-air"></td></tr>
+
+            <!-- tambahan lingkungan -->
+            <tr><td><i class="fa-solid fa-school"></i> Jarak ke Sekolah</td><td id="spec-school"></td></tr>
+            <tr><td><i class="fa-solid fa-hospital"></i> Jarak ke RS/Klinik</td><td id="spec-hospital"></td></tr>
+            <tr><td><i class="fa-solid fa-bus"></i> Jarak ke Transportasi</td><td id="spec-transport"></td></tr>
+            <tr><td><i class="fa-solid fa-city"></i> Jenis Lingkungan</td><td id="spec-env"></td></tr>
+            <tr><td><i class="fa-solid fa-industry"></i> Material Bangunan</td><td id="spec-material"></td></tr>
+            <tr><td><i class="fa-solid fa-calendar-days"></i> Tahun Bangun</td><td id="spec-year"></td></tr>
+          </table>
+
+          <div class="score-boxes">
+            <div class="score-row">
+              <label>Keamanan</label>
+              <div class="progress"><div id="score-sec"></div></div>
+              <span id="score-sec-text"></span>
+            </div>
+            <div class="score-row">
+              <label>Fasilitas</label>
+              <div class="progress"><div id="score-fas"></div></div>
+              <span id="score-fas-text"></span>
+            </div>
+            <div class="score-row">
+              <label>Aman dari Banjir</label>
+              <div class="progress"><div id="score-ban"></div></div>
+              <span id="score-ban-text"></span>
+            </div>
+          </div>
+
+          <div class="desc-box">
+            <h4>Penjelasan & Catatan</h4>
+            <p id="modal-desc"></p>
+          </div>
+
+          <div class="modal-actions">
+            <a id="contactSeller" class="btn contact-btn" href="#">Hubungi Penjual</a>
+            <button id="closeBottom" class="btn ghost">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<!-- ================= FEATURES SECTION ================= -->
+<section id="features" class="features-section">
+  <div class="container">
+    <h2 class="features-title">Fitur Unggulan Geo-Home</h2>
+
+    <div class="features-grid">
+
+      <!-- Feature 1 -->
+      <div class="feature-card">
+        <img src="property-contract.png" alt="Our Properties" class="feature-icon">
+        <h3>Our Properties</h3>
+        <p>Discover a wide range of properties that suit your lifestyle. From cozy houses to luxury homes.</p>
+        <a href="#" class="feature-link">Learn More</a>
+      </div>
+
+      <!-- Feature 2 -->
+      <div class="feature-card">
+        <img src="selling.png" alt="Property for Sale" class="feature-icon">
+        <h3>Property for Sale</h3>
+        <p>Find your dream property from our curated list of homes and apartments available for sale.</p>
+        <a href="#" class="feature-link">Learn More</a>
+      </div>
+<!--378253-->
+      <!-- Feature 3 -->
+      <div class="feature-card">
+        <img src="agent.png" alt="Real Estate Agent" class="feature-icon">
+        <h3>Real Estate Agent</h3>
+        <p>Our expert agents are ready to guide you through each step of your real estate journey.</p>
+        <a href="#" class="feature-link">Learn More</a>
+      </div>
+
+      <!-- Feature 4 -->
+      <div class="feature-card">
+        <img src="house.png" alt="House for Sale" class="feature-icon">
+        <h3>House for Sale</h3>
+        <p>Explore our collection of houses for sale, tailored to meet various tastes and budgets.</p>
+        <a href="#" class="feature-link">Learn More</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <h2>Hubungi Kami</h2>
+  <p class="subtext">Kami siap membantu Anda menemukan rumah impian berdasarkan data geografis yang akurat.</p>
+
+  <div class="contact-container">
+    <div class="contact-info">
+      <div class="info-item">
+        <i class="fa-solid fa-envelope"></i>
+        <div>
+          <h4>Email</h4>
+          <p>info@geohome.com</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <h4>Telepon</h4>
+          <p>+62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-location-dot"></i>
+        <div>
+          <h4>Alamat</h4>
+          <p>Jakarta, Indonesia</p>
+        </div>
+      </div>
+
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html"
+        frameborder="0"
+        class="mini-map"
+      ></iframe>
+    </div>
+
+    <form>
+      <h3>Kirim Pesan</h3>
+      <input type="text" placeholder="Nama Anda" required>
+      <input type="email" placeholder="Email Anda" required>
+      <textarea placeholder="Pesan Anda..." required></textarea>
+      <button type="submit">Kirim Sekarang</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="footer-logo">
+      <img src="logorv.png" alt="Logo">
+    </div>
+
+    <!-- Tentang Kami -->
+    <div class="footer-section">
+      <h3>Tentang Kami</h3>
+      <p>Kami sebagai perusahaan yang bergerak di bidang pemasaran properti, kami siap membantu Anda menemukan hunian atau investasi terbaik.</p>
+      <a href="#" class="footer-link">Read more</a>
+    </div>
+
+    <!-- Hubungi Kami -->
+    <div class="footer-section">
+      <h3>Hubungi Kami</h3>
+      <p>📍 Jl. Pangkal Perjuangan By Pass KM 1, Tanjungpura,
+      Kec. Karawang Barat, Kab. Karawang, Jawa Barat, Indonesia</p>
+      <p>✉ Geo-Homeofficial@gmail.com</p>
+      <a href="#" class="footer-link">Kebijakan Privasi</a>
+    </div>
+
+    <!-- Media Sosial -->
+    <div class="footer-section">
+      <h3>Media Sosial</h3>
+      <p>Facebook</p>
+      <p>Instagram</p>
+      <p>whatsApp</p>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© Copyright 2025 by Geo-Home</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
